@@ -1,0 +1,9 @@
+{
+  "LambdaFunctionConfigurations": [
+    {
+      "Id": "on-create",
+      "LambdaFunctionArn": "arn:aws:lambda:sa-east-1:000000000000:function:FileIngest",
+      "Events": ["s3:ObjectCreated:*"]
+    }
+  ]
+}
